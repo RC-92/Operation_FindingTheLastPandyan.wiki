@@ -63,3 +63,9 @@ This project enables users to methodically generate prompts using a generative A
 5. Copy the prompt and paste it into a new Claude chat.
 
 ---
+
+
+
+# Screenshots
+
+![image](https://github.com/user-attachments/assets/792accfe-e901-47a7-b9dc-394291563493)
